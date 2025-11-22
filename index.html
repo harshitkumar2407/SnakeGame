@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Snake Game</title>
+    <link rel="stylesheet" href="style.css">
+     <style>body{background-color: #333;}</style>
+</head>
+
+<body>
+    <main>
+        <section>
+            <div class="infos">
+                <div class="info">
+                    <h3>
+                        High Score:
+                        <span id="high-score">50</span>
+                    </h3>
+                </div>
+                <div class="info">
+                    <h3>
+                         Score:
+                        <span id="score">0</span>
+                    </h3>
+                </div>
+                <div class="info">
+                    <h3>
+                        Time:
+                        <span id="Time">00:00</span>
+                    </h3>
+                </div>
+            </div>
+            <div class="board"></div>
+        </section>
+        <div class="modal">
+            <div class="start-game">
+                <h3>
+                    Welcome to Snake Game
+                </h3>
+                <button class="btn btn-start">Start Game </button>
+            </div>
+            <div class="game-over">
+                <h3>Game Over</h3>
+                <button class="btn btn-restart">Restart Game</button>
+            </div>
+        </div>
+
+        <script src="script.js"></script>
+    </main>
+    
+</body>
+</html>
+
+
+
+
+
+<!-- 
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <style>
+    body {
+      margin: 0;
+      background: #0e1117;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(30, 20px);
+      grid-auto-rows: 20px;
+      gap: 2px;
+    }
+    .cell {
+      background: #2d333b;
+      border: 1px solid #30363d;
+    }
+  </style>
+</head>
+<body>
+  <div class="grid" id="grid"></div>
+  <script>
+    const grid = document.getElementById('grid');
+    for (let i = 0; i < 900; i++) {
+      const cell = document.createElement('div');
+      cell.className = 'cell';
+      grid.appendChild(cell);
+    }
+  </script>
+</body>
+</html> -->
